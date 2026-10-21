@@ -1,5 +1,5 @@
 ---
-title: About Jun Liu
+title: About Jun Liu 刘隽
 feature_text: | 
   Nice to meet you
 feature_image: "https://picsum.photos/1300/400?image=989"
