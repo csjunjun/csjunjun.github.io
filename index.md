@@ -17,6 +17,7 @@ Researchers and students who are interested in my research topics are very welco
 
 ## Publications
 
+- **J. Liu**, [C. C. Chang](https://ccchang-home.web.app/), [J. Zhou](https://www.fst.um.edu.mo/personal/jtzhou/), [I. Echizen](https://research.nii.ac.jp/~iechizen/official/members_echizen-e.html). TALA: Surrogate-Free Query-Based Black-Box Attacks on Image Forgery Localization. **ICLR** 2027.
 - **J. Liu**, [L. Y. Zhang](https://leozhangcs.github.io/), F. Li, [I. Echizen](https://research.nii.ac.jp/~iechizen/official/members_echizen-e.html), [J. Zhou](https://www.fst.um.edu.mo/personal/jtzhou/). [Low-Cost Hard-Label Adversarial Attack with Theoretical Foundations.](https://arxiv.org/abs/2601.14300) **USENIX Security** 2026 Cycle 2.
 - **J. Liu**, [J. Zhou](https://www.fst.um.edu.mo/personal/jtzhou/), [J. Zeng](https://zengjiandian.github.io/), [J. Tian](https://jinyutian.github.io/), [I. Echizen](https://research.nii.ac.jp/~iechizen/official/members_echizen-e.html). [DifAttack++: Query-Efficient Black-Box Adversarial Attack via Hierarchical Disentangled Feature Space in Cross-Domain.](https://arxiv.org/abs/2406.03017) **IEEE TDSC** 2026.
 - **J. Liu**, [J. Zhou](https://www.fst.um.edu.mo/personal/jtzhou/), [J. Zeng](https://zengjiandian.github.io/), [J. Tian](https://jinyutian.github.io/). [Difattack: Query-efficient black-box adversarial attack via disentangled feature space](https://ojs.aaai.org/index.php/AAAI/article/view/28156). **AAAI** 2024.
