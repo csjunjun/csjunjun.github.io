@@ -39,6 +39,8 @@ Researchers and students who are interested in my research topics are very welco
 - IEEE Transactions on Neural Networks and Learning Systems. (TNNLS)
 - IEEE Transactions on Circuits and Systems for Video Technology. (TCSVT)
 - IEEE Transactions on Industrial Informatics. (TII)
+- Pattern Recognition. (PR)
+- ACM Transactions on AI Security and Privacy. (TAISAP)
 
 ### Conferences
 
