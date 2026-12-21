@@ -139,7 +139,7 @@ h3 { font-size: 1rem; }
     
       <li class="paper">
         <span class="venue">ICLR 2027</span>
-        <h4><a href="https://arxiv.org/abs/2603.17343">EvoGuard: An Extensible Agentic RL-based Framework for Practical and Evolving AI-Generated Image Detection</a></h4>
+        <h4><a href="https://openreview.net/forum?id=vvFCD6b0E5">EvoGuard: An Extensible Agentic RL-based Framework for Practical and Evolving AI-Generated Image Detection</a></h4>
         <div class="authors"><p>C. Zhu, M. Wang, <strong>J. Liu</strong>, I. Echizen</p>
 </div>
       </li>
@@ -153,7 +153,7 @@ h3 { font-size: 1rem; }
     
       <li class="paper">
         <span class="venue">USENIX Security 2026 Cycle 2</span>
-        <h4><a href="https://arxiv.org/abs/2601.14300">Low-Cost Hard-Label Adversarial Attack with Theoretical Foundations</a></h4>
+        <h4><a href="https://www.usenix.org/conference/usenixsecurity26/presentation/liu-jun">Low-Cost Hard-Label Adversarial Attack with Theoretical Foundations</a></h4>
         <div class="authors"><p><strong>J. Liu</strong>, <a href="https://leozhangcs.github.io/">L. Y. Zhang</a>, F. Li, <a href="https://research.nii.ac.jp/~iechizen/official/members_echizen-e.html">I. Echizen</a>, <a href="https://www.fst.um.edu.mo/personal/jtzhou/">J. Zhou</a></p>
 </div>
       </li>
