@@ -127,7 +127,7 @@ h3 { font-size: 1rem; }
   <h3>If your institution has an MOU with NII</h3>
   <p>Please apply to the <a href="https://www.nii.ac.jp/en/about/international/mouresearch/">NII International Internship Program</a> through your home institution.</p>
   <h3>If your institution does not have an MOU with NII</h3>
-  <p>You are welcome to inquire about research visits or internships on an individual basis. Please email <a href="mailto:iechizen@nii.ac.jp">Prof. Isao Echizen</a> or contact <a href="mailto:whran@nii.ac.jp">whran@nii.ac.jp</a> and attach your CV.</p>
+  <p>You are welcome to inquire about research visits or internships on an individual basis. Please email <a href="mailto:iechizen@nii.ac.jp">Prof. Isao Echizen</a> or contact <a href="mailto:csjunliu@nii.ac.jp">csjunliu@nii.ac.jp</a> and attach your CV.</p>
 </section>
 
 <section class="section" aria-labelledby="publications">
