@@ -1,4 +1,4 @@
-<img width="468" height="60" alt="image" src="https://github.com/user-attachments/assets/7e8d45b7-22ab-4c2a-8feb-bfda4c3e4587" />---
+---
 title: About Jun Liu 刘隽
 feature_text: | 
   Nice to meet you
