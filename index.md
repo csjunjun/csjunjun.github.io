@@ -1,4 +1,4 @@
----
+<img width="468" height="60" alt="image" src="https://github.com/user-attachments/assets/7e8d45b7-22ab-4c2a-8feb-bfda4c3e4587" />---
 title: About Jun Liu 刘隽
 feature_text: | 
   Nice to meet you
@@ -30,6 +30,9 @@ Researchers and students who are interested in my research topics are very welco
 - W. Sun, [J. Zhou](https://www.fst.um.edu.mo/personal/jtzhou/), [L. Dong](https://nbudongli.github.io/), [J. Tian](https://jinyutian.github.io/), **J. Liu**. [Optimal pre-filtering for improving Facebook shared images.](https://ieeexplore.ieee.org/document/9477083) **IEEE TIP** 2021.
 - B. Bok, F. Waseda, **J. Liu**, I. Echizen. [Rethinking Brain Decoding with CLIP: The Role of Adversarial Robustness](https://arxiv.org/abs/2607.03165). Arxiv 2026.
 
+## Patents
+- 2025 Techniques for obtaining an image detection model, Co-inventor, Chinese Invention Patent CN114359144B, granted May 20, 2025. Patent holder: Alibaba (China) Co., Ltd.
+- 2025 Image Recognition Model Training Method and Image Recognition Method, Co-inventor, Chinese Invention Patent CN116188796B, granted September 16, 2025. Patent holder: Alibaba (China) Co., Ltd.
 
 ## Academic Service
 ### Journals
@@ -52,6 +55,7 @@ Researchers and students who are interested in my research topics are very welco
 - Neural Information Processing Systems (NeurIPS)
 
 ## Rewards
+- 2024 Championship in DeepFake Image Detection, 1/1500, Participant, Global Multimedia Deepfake Detection Challenge, hosted by Alibaba and Tsinghua University.
 - 2022 H. Wu, J. Zhou, **J. Liu**, W. Sun. Championship in Forgery Detection Competition, 1/1561, Participant, Security AI Challenger, hosted by Alibaba and Tsinghua University. 
 - 2022 **J. Liu**, ..., The Fourth Place, in Challenge of Targeted Adversarial Attacks against Face recognition, hosted by China Society of Image and Graphics.
 - 2020-2025 The UM Macao PhD Scholarship, University of Macau. 
