@@ -2,6 +2,7 @@
 layout: none
 permalink: /
 ---
+{::nomarkdown}
 <!doctype html>
 <html lang="en">
 <head>
@@ -331,3 +332,5 @@ h3 { font-size: 1rem; }
   </footer>
 </body>
 </html>
+
+{:/nomarkdown}
