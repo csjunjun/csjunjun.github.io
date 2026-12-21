@@ -119,7 +119,7 @@ h3 { font-size: 1rem; }
 <section class="section" aria-labelledby="background">
   <h2 id="background">Background</h2>
   <p>I received my Ph.D. from the <a href="https://skliotsc.um.edu.mo/">State Key Laboratory of Internet of Things for Smart City</a> at the University of Macau, supervised by <a href="https://www.fst.um.edu.mo/personal/jtzhou/">Prof. Jiantao Zhou</a>. I earned my B.S. and M.S. in Software Engineering at Beihang University, then spent two years at Tencent Shenzhen working on machine learning for financial risk control.</p>
-  <p>I welcome conversations and collaboration with researchers and students interested in these topics.</p>
+  <p>I welcome conversations and collaboration with researchers and students interested in these topics. Students interested in working with me can apply for an internship through the <a href="https://www.nii.ac.jp/en/about/international/mouresearch/internship2026-2/">official NII internship program</a>.</p>
 </section>
 
 <section class="section" aria-labelledby="publications">
