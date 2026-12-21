@@ -119,7 +119,15 @@ h3 { font-size: 1rem; }
 <section class="section" aria-labelledby="background">
   <h2 id="background">Background</h2>
   <p>I received my Ph.D. from the <a href="https://skliotsc.um.edu.mo/">State Key Laboratory of Internet of Things for Smart City</a> at the University of Macau, supervised by <a href="https://www.fst.um.edu.mo/personal/jtzhou/">Prof. Jiantao Zhou</a>. I earned my B.S. and M.S. in Software Engineering at Beihang University, then spent two years at Tencent Shenzhen working on machine learning for financial risk control.</p>
-  <p>I welcome conversations and collaboration with researchers and students interested in these topics. Students interested in working with me can apply for an internship through the <a href="https://www.nii.ac.jp/en/about/international/mouresearch/internship2026-2/">official NII internship program</a>.</p>
+</section>
+
+<section class="section" aria-labelledby="prospective-students">
+  <h2 id="prospective-students">Prospective Students</h2>
+  <p>NII has long-standing partnerships with universities and research institutes worldwide. If you are interested in a research visit or internship at NII, please check the <a href="https://www.nii.ac.jp/en/about/international/mou/">list of partner institutions</a> to see whether your home institution has a Memorandum of Understanding (MOU) with NII.</p>
+  <h3>If your institution has an MOU with NII</h3>
+  <p>Please apply to the <a href="https://www.nii.ac.jp/en/about/international/mouresearch/">NII International Internship Program</a> through your home institution.</p>
+  <h3>If your institution does not have an MOU with NII</h3>
+  <p>You are welcome to inquire about research visits or internships on an individual basis. Please email <a href="mailto:iechizen@nii.ac.jp">Prof. Isao Echizen</a> or contact <a href="mailto:whran@nii.ac.jp">whran@nii.ac.jp</a> and attach your CV.</p>
 </section>
 
 <section class="section" aria-labelledby="publications">
