@@ -295,7 +295,7 @@ h3 { font-size: 1rem; }
     <li>2024 Championship in DeepFake Image Detection, 1/1500, Participant, Global Multimedia Deepfake Detection Challenge, hosted by Alibaba and Tsinghua University.</li>
     <li>2022 H. Wu, J. Zhou, <strong>J. Liu</strong>, W. Sun. Championship in Forgery Detection Competition, 1/1561, Participant, Security AI Challenger, hosted by Alibaba and Tsinghua University.</li>
     <li>2022 <strong>J. Liu</strong>, …, The Fourth Place, in Challenge of Targeted Adversarial Attacks against Face recognition, hosted by China Society of Image and Graphics.</li>
-    <li>2020-2025 The UM Macao PhD Scholarship, University of Macau.</li>
+    <li>2020-2025 <a href="https://grs.um.edu.mo/index.php/prospective-students/phd-funding/um-phd-scholarship/">The UM Macao PhD Scholarship</a>, University of Macau.</li>
     <li>2018 Outstanding Employee of Graduate Closed Training, Tencent.</li>
     <li>2015&amp;2018 Outstanding Graduate, Beihang University.</li>
     <li>2015 Excellent Student Cadres, Beihang University.</li>
