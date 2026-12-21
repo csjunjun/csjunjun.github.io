@@ -123,7 +123,7 @@ h3 { font-size: 1rem; }
 
 <section class="section" aria-labelledby="prospective-students">
   <h2 id="prospective-students">Prospective Students</h2>
-  <p>NII has long-standing partnerships with universities and research institutes worldwide. If you are interested in a research visit or internship at NII, please check the <a href="https://www.nii.ac.jp/en/about/international/mou/">list of partner institutions</a> to see whether your home institution has a Memorandum of Understanding (MOU) with NII.</p>
+  <p>NII has long-standing partnerships with universities and research institutes worldwide. If you are interested in a research visit or internship at NII, please check the <a href="https://www.nii.ac.jp/en/about/international/mou/">list of partner institutions</a> to see whether your home institution has a Memorandum of Understanding (MOU) with NII. Under the <a href="https://www.nii.ac.jp/en/about/international/mouresearch/internship2026-1/index.html">2026 first-call guidelines</a>, accepted interns receive JPY 5,700 per day toward living expenses, with external funding counted toward that amount, and may qualify for help with travel insurance under the program’s conditions.</p>
   <h3>If your institution has an MOU with NII</h3>
   <p>Please apply to the <a href="https://www.nii.ac.jp/en/about/international/mouresearch/">NII International Internship Program</a> through your home institution.</p>
   <h3>If your institution does not have an MOU with NII</h3>
